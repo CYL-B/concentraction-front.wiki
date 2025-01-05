@@ -27,3 +27,9 @@ This page is meant to document each component on the app.
 # Scrolltop
 
 # Sign-up
+
+# Tabs
+
+# Tags
+
+# Typography
