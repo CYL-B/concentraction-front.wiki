@@ -1,30 +1,29 @@
-# Components
 This page is meant to document each component on the app. 
 
-## Button
+# Button
 
-## Calendar
+# Calendar
 
-## Carousel
+# Carousel
 
-## Divider
+# Divider
 
-## Dnd
+# Dnd
 
-## Icon
+# Icon
 
-## Input
+# Input
 
-## Layout
+# Layout
 
-## Links
+# Links
 
-## Modal
+# Modal
 
-## Navigation
+# Navigation
 
-## Objectives
+# Objectives
 
-## Scrolltop
+# Scrolltop
 
-## Sign-up
+# Sign-up
